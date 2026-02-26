@@ -1,0 +1,12 @@
+{
+  "version": "1.0.2",
+  "release_date": "2026-02-26",
+  "download_url": "https://github.com/your-username/SLH-Quote-AI/releases/download/v1.0.2/SLH_Quote_AI.exe",
+  "changelog": [
+    "Added in-app GitHub update system",
+    "Auto-download and install updates",
+    "Progress tracking during downloads",
+    "Bug fixes and improvements"
+  ],
+  "notes": "This is a template version.json file. Upload this to your GitHub repository's main branch."
+}
